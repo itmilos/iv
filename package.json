@@ -1,0 +1,42 @@
+{
+  "name": "@iv-monorepo/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "dev": "nx run main:dev",
+    "dev:main": "nx run main:dev",
+    "dev:architecture": "nx run architecture:dev",
+    "dev:branding": "nx run branding:dev",
+    "build": "nx run main:build",
+    "build:main": "nx run main:build",
+    "build:architecture": "nx run architecture:build",
+    "build:branding": "nx run branding:build",
+    "preview": "nx run main:preview",
+    "preview:main": "nx run main:preview",
+    "preview:architecture": "nx run architecture:preview",
+    "preview:branding": "nx run branding:preview",
+    "astro": "nx run main:astro",
+    "clean": "nx reset",
+    "graph": "nx graph"
+  },
+  "private": true,
+  "dependencies": {
+    "@getbrevo/brevo": "^2.2.0",
+    "@types/three": "^0.177.0",
+    "astro": "^5.10.0",
+    "three": "^0.177.0"
+  },
+  "devDependencies": {
+    "@astrojs/tailwind": "^6.0.2",
+    "@nx/js": "21.2.1",
+    "@nx/workspace": "21.2.1",
+    "@tailwindcss/typography": "^0.5.16",
+    "autoprefixer": "^10.4.21",
+    "nx": "21.2.1",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17"
+  },
+  "workspaces": [
+    "apps/*"
+  ]
+}

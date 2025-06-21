@@ -1,0 +1,61 @@
+/* Component styles for IV Architecture */
+@layer components {
+  /* Containers */
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Buttons - Following Nielsen Norman Group's usability guidelines */
+  .btn {
+    @apply inline-block text-center font-medium rounded-sm transition-colors py-3 px-6 min-w-40;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-light hover:bg-primary/90 active:bg-primary/80 border border-transparent;
+  }
+  
+  .btn-secondary {
+    @apply bg-bronze text-light hover:bg-bronze/90 active:bg-bronze/80 border border-transparent;
+  }
+  
+  .btn-outline {
+    @apply bg-transparent border border-primary text-primary hover:bg-primary/10 active:bg-primary/15;
+  }
+  
+  .btn-text {
+    @apply bg-transparent text-accent hover:text-accent/80 p-1 min-w-0 border-b border-transparent hover:border-accent/80;
+  }
+
+  .btn-disabled {
+    @apply bg-secondary/20 text-secondary/60 cursor-not-allowed opacity-70;
+  }
+  
+  /* Focus styles for accessibility */
+  .btn:focus-visible {
+    @apply outline outline-2 outline-accent outline-offset-2;
+  }
+  
+  /* Sections */
+  .section {
+    @apply py-16 md:py-24;
+  }
+  
+  .section-header {
+    @apply mb-12 text-center;
+  }
+  
+  /* Cards */
+  .card {
+    @apply bg-light rounded-sm shadow-md p-6 transition-all duration-300;
+  }
+  
+  /* Hero Section */
+  .hero {
+    @apply pt-32 pb-16 relative;
+  }
+  
+  /* Page Headers */
+  .page-header {
+    @apply relative py-16 bg-primary;
+  }
+} 

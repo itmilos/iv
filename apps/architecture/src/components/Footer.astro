@@ -1,0 +1,84 @@
+---
+const currentYear = new Date().getFullYear();
+
+const footerLinks = [
+  {
+    title: "Company",
+    links: [
+      { label: "About", url: "#about" },
+      { label: "Services", url: "#services" },
+      { label: "Projects", url: "#projects" },
+      { label: "Contact", url: "#contact" }
+    ]
+  },
+  {
+    title: "Services",
+    links: [
+      { label: "Architecture Design", url: "#services" },
+      { label: "Interior Design", url: "#services" },
+      { label: "3D Visualization", url: "#services" },
+      { label: "Custom Branding", url: "#services" }
+    ]
+  },
+  {
+    title: "Legal",
+    links: [
+      { label: "Privacy Policy", url: "/privacy" },
+      { label: "Terms of Service", url: "/terms" }
+    ]
+  }
+];
+---
+
+<footer class="bg-primary text-white pt-16 pb-8">
+  <div class="container">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-16">
+      <!-- Logo and Description -->
+      <div class="lg:col-span-2">
+        <a href="/" class="text-3xl font-serif font-medium text-white inline-block mb-4">
+          IV<span class="text-accent">.</span>
+        </a>
+        <p class="text-white/70 max-w-md mb-6">
+          Elevating everyday life through intentional design to inspire people. Our European aesthetics meets American lifestyle approach creates spaces of exceptional beauty and functionality.
+        </p>
+        <div class="flex space-x-4">
+          <a href="#" class="text-white/70 hover:text-accent transition-colors" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Footer Links -->
+      {footerLinks.map(column => (
+        <div>
+          <h3 class="text-lg font-medium mb-4">{column.title}</h3>
+          <ul class="space-y-3">
+            {column.links.map(link => (
+              <li>
+                <a 
+                  href={link.url} 
+                  class="text-white/70 hover:text-accent transition-colors"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    
+    <hr class="border-white/10 mb-8" />
+    
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <p class="text-white/50 text-sm">
+        &copy; {currentYear} IV Architecture & Design Studio. All rights reserved.
+      </p>
+      <p class="text-white/50 text-sm mt-2 md:mt-0">
+        Made with intention & purpose
+      </p>
+    </div>
+  </div>
+</footer> 

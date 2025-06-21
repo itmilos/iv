@@ -1,0 +1,27 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@iv-monorepo/architecture": ["apps/architecture/src/index.ts"],
+      "@iv-monorepo/architecture/*": ["apps/architecture/src/*"],
+      "@iv-monorepo/branding": ["apps/branding/src/index.ts"],
+      "@iv-monorepo/branding/*": ["apps/branding/src/*"],
+      "@iv-monorepo/main": ["apps/main/src/index.ts"],
+      "@iv-monorepo/main/*": ["apps/main/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+} 

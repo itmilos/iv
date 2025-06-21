@@ -1,0 +1,37 @@
+{
+  "name": "branding",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/branding/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "astro build",
+        "cwd": "apps/branding"
+      }
+    },
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "astro dev",
+        "cwd": "apps/branding"
+      }
+    },
+    "preview": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "astro preview",
+        "cwd": "apps/branding"
+      }
+    },
+    "astro": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "astro",
+        "cwd": "apps/branding"
+      }
+    }
+  },
+  "tags": ["type:app", "framework:astro"]
+} 
